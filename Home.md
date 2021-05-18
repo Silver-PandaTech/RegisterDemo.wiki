@@ -1,0 +1,2 @@
+Welcome to the RegisterDemo wiki!
+This project is a middle ground of the complete application. the source code is in the code section as well as a .exe file for you to run if you are sure you can run it safley. if you are unsure, use a virtual machine or neglect this code.
